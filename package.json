@@ -1,0 +1,19 @@
+{
+    "name": "servidor-mvc",
+    "version": "1.0.0",
+    "description": "Exercício MVC Node.js funcionários",
+    "main": "server.js",
+    "scripts": {
+        "start": "nodemon server.js"
+    },
+    "dependencies": {
+        "express": "^4.22.1"
+    },
+    "devDependencies": {
+        "nodemon": "^3.1.14"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "commonjs"
+}
